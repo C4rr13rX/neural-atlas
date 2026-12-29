@@ -485,12 +485,21 @@ function go(n) {
         return;
     panel.close();
     const h = '#' + pad(n % pages.length + 1);
-    if (location.hash !== h)
+    if (location.hash !== h) {
+        slide = n % pages.length;
+        selected = 0;
         location.hash = h;
+        paint();
+    }
     else
         stage.scrollTop = 0;
 }
-window.addEventListener('hashchange', () => { panel.close(); slide = hashSlide(); selected = 0; paint(); });
+window.addEventListener('hashchange', () => { if (slide !== hashSlide()) {
+    panel.close();
+    slide = hashSlide();
+    selected = 0;
+    paint();
+} });
 function full() {
     if (document.fullscreenElement)
         document.exitFullscreen();
