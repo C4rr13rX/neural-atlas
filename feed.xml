@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:30:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:03:52 GMT</lastBuildDate>
+    <item>
+      <title>At least one two-sign response was striato-thalamic</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-xvwoit</link>
+      <guid isPermaLink="false">neural-atlas:result-xvwoit</guid>
+      <pubDate>Wed, 30 Dec 2026 17:03:52 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Among 65 sampled striato-thalamic units, one or two showed both increased and decreased firing after active stimulation. The response clustering retained 42 striato-thalamic responders and excluded four responders across all regions. Zero overlap would require 47 distinct striato-thalamic responders. The bound uses the preprint figures and assumes the response clustering preserved their anatomical labels.</description>
+    </item>
     <item>
       <title>Regional margins constrain paired suppression</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#sham</link>
