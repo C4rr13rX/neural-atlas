@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:03:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:52:15 GMT</lastBuildDate>
+    <item>
+      <title>How much sleep-stage coverage carries into the later segment</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-d7vcwz</link>
+      <guid isPermaLink="false">neural-atlas:result-d7vcwz</guid>
+      <pubDate>Wed, 30 Dec 2026 19:52:15 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Among 2,553 usable later EEG target windows across 15 recordings, 2,315 (90.7%) had a sleep stage present among usable earlier target windows in the same recording. Stage presence does not balance stage frequencies, remove artifacts or validate transfer to a new recording.</description>
+    </item>
     <item>
       <title>At least one two-sign response was striato-thalamic</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-xvwoit</link>
