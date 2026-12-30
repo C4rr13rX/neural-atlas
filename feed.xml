@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:30:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:02:17 GMT</lastBuildDate>
+    <item>
+      <title>EEG prediction error at matched sleep stages</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-14xobja</link>
+      <guid isPermaLink="false">neural-atlas:result-14xobja</guid>
+      <pubDate>Wed, 30 Dec 2026 22:02:17 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Across 49 recording-and-stage groups in 15 recordings, adding physiology changed standardized squared-error gain by 0.020094 less at transitions than at same-stage windows. Groups covered 405 transitions and 1,785 same-stage windows. The later windows were previously explored. Some groups had just one window on a side, and successive windows can share an epoch.</description>
+    </item>
     <item>
       <title>EEG model gain around sleep-stage changes</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-pp2m3o</link>
