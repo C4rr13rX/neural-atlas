@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Neural Atlas · Research updates</title>
+    <link>https://c4rr13rx.github.io/neural-atlas/</link>
+    <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
+    <language>en-US</language>
+    <lastBuildDate>Wed, 30 Dec 2026 15:30:32 GMT</lastBuildDate>
+    <item>
+      <title>Regional margins constrain paired suppression</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#sham</link>
+      <guid isPermaLink="false">neural-atlas:sham</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:32 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Among 25 units in right posteromedial Heschl&amp;apos;s gyrus, the reported 18 active-suppressed and 12 sham-suppressed counts require at least five and allow up to 12 units to be suppressed in both conditions. The bound assumes both conditions refer to the same 25 units. The paired count and its cause remain unresolved.</description>
+    </item>
+    <item>
+      <title>Where could the two mixed responses belong?</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#allocation</link>
+      <guid isPermaLink="false">neural-atlas:allocation</guid>
+      <pubDate>Wed, 30 Dec 2026 14:31:01 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>The reported totals allow six allocations across three regional groups. Each allocation also fits the reported left and right hemisphere counts. Expand the comparison below to see what changes while the overall counts stay fixed. These are feasible counts under the reported margins alone. They carry no probability weights. The study pooled four people, and other observations could narrow the possibilities.</description>
+    </item>
+    <item>
+      <title>How unusual was the two-cell overlap?</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#overlap</link>
+      <guid isPermaLink="false">neural-atlas:overlap</guid>
+      <pubDate>Wed, 30 Dec 2026 14:27:13 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Two of 185 recorded units showed both increases and decreases in firing. Randomly assigning the two response labels with their observed counts would give an average overlap of 10.27 units. Preserving the counts within three anatomical groups lowers the expectation to 5.11. A comparison of fixed counts across four people. This calculation does not account for clustering by participant or identify the two cells’ pathways.</description>
+    </item>
+    <item>
+      <title>How much did the heart and breathing signals add?</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#physiology</link>
+      <guid isPermaLink="false">neural-atlas:physiology</guid>
+      <pubDate>Wed, 30 Dec 2026 14:27:13 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>In later recordings from 15 people, adding heartbeat timing, arterial pressure and breathing to the previous EEG window raised mean R² from 0.529 to 0.550. The target was the log ratio of slow to fast scalp EEG power in each 30-second window. Models used retrospective normalization and earlier data from the other participants. The same cohort supplied both time segments. Pressure was recorded with a catheter.</description>
+    </item>
+  </channel>
+</rss>
