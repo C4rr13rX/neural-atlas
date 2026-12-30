@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:46:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:30:10 GMT</lastBuildDate>
+    <item>
+      <title>EEG model gain around sleep-stage changes</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-pp2m3o</link>
+      <guid isPermaLink="false">neural-atlas:result-pp2m3o</guid>
+      <pubDate>Wed, 30 Dec 2026 21:30:10 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Across 14 recordings scoreable in both groups, adding heart, blood pressure and breathing features to lagged EEG changed mean R² by −0.027828 in 407 stage-change windows and −0.000433 in 1,772 same-stage windows. The paired contrast was negative in seven recordings and positive in seven. The later windows had already been explored. The groups can differ in stage mix, window count and EEG variance.</description>
+    </item>
     <item>
       <title>EEG model gain on shared sleep stages</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-177paic</link>
