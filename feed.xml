@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:14:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:38:59 GMT</lastBuildDate>
+    <item>
+      <title>The EEG reversal depends on which stages remain eligible</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-1u5flry</link>
+      <guid isPermaLink="false">neural-atlas:result-1u5flry</guid>
+      <pubDate>Thu, 31 Dec 2026 08:38:59 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>The 30-second error contrast reversed under equal-stage weighting after 15 of 15 single-recording omissions with four stages held fixed, and after 13 of 15 when stage eligibility was recalculated after each omission. These are descriptive comparisons of frozen predictions and archived stage labels from 15 recordings.</description>
+    </item>
     <item>
       <title>Two recording omissions can reverse the four-epoch EEG contrast</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-13uepbw</link>
