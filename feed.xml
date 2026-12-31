@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:42:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:58:26 GMT</lastBuildDate>
+    <item>
+      <title>Dublin oxygen minima do not always pin the event clock</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-l0m7a5</link>
+      <guid isPermaLink="false">neural-atlas:result-l0m7a5</guid>
+      <pubDate>Thu, 31 Dec 2026 15:58:26 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>In a published 25-recording Dublin analysis, at least 10 recordings lacked a unique best match at zero shift. Eight retained recordings had a best shift 15 seconds from zero, one excluded recording had a best shift 135 seconds from zero, and a separate retained recording had three tied best shifts including zero. The oxygen-minimum comparison used a 15-second grid. It supplies no finer clock accuracy or calibration of EEG and oxygen response delays.</description>
+    </item>
     <item>
       <title>Respiratory annotation timing in 16 of 18 MIT-BIH records</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-ve7ejo</link>
