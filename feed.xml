@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:32:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:48:30 GMT</lastBuildDate>
+    <item>
+      <title>Equal-stage rows preserve more timing windows</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-1i5xj7j</link>
+      <guid isPermaLink="false">neural-atlas:result-1i5xj7j</guid>
+      <pubDate>Thu, 31 Dec 2026 14:48:30 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Three Dublin sleep-stage files admit 50,240 integer-second starts for 26-second windows within one sleep stage when adjacent equal-stage rows are merged. Treating each 30-second row as a separate interval admits 9,290 starts, a loss of 40,950. Stage coverage is measured relative to the first annotation row. Respiratory exclusions, channel quality and the waveform clock still need verification.</description>
+    </item>
     <item>
       <title>Two header clocks differ by ten minutes across one recording gap</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-1mclpu4</link>
