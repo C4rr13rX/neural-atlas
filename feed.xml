@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:38:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:32:39 GMT</lastBuildDate>
+    <item>
+      <title>Two header clocks differ by ten minutes across one recording gap</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-1mclpu4</link>
+      <guid isPermaLink="false">neural-atlas:result-1mclpu4</guid>
+      <pubDate>Thu, 31 Dec 2026 14:32:39 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>The MIT-BIH sleep database contains two nights split into file pairs. The wall-clock and nominal counter differences between file starts disagree by 600 seconds for one pair and agree at the stated precision for the other. The comparison assumes a shared counter scale across each pair. The headers leave the physical duration of the first gap unresolved.</description>
+    </item>
     <item>
       <title>The EEG reversal depends on which stages remain eligible</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-1u5flry</link>
