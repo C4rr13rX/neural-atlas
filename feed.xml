@@ -6,7 +6,15 @@
     <atom:link href="https://c4rr13rx.github.io/neural-atlas/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New research findings, replications and corrections from Adam C. Edsall’s Neural Atlas. Each entry links directly to the relevant presentation slide.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:21:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:48:12 GMT</lastBuildDate>
+    <item>
+      <title>Clock shifts shrink isolated oxygen-search support</title>
+      <link>https://c4rr13rx.github.io/neural-atlas/#result-twl13a</link>
+      <guid isPermaLink="false">neural-atlas:result-twl13a</guid>
+      <pubDate>Thu, 31 Dec 2026 17:48:12 GMT</pubDate>
+      <category>Reanalysis</category>
+      <description>Across three Dublin recordings, 293 of 481 oxygen-search windows overlapped another annotated event at zero shift. Of the 188 isolated windows, 101 stayed isolated across all focal shifts within 15 seconds of zero and six stayed isolated within 300 seconds of zero. The search runs from the focal onset to 30 seconds after its end and moves against fixed annotations. The counts describe annotation overlap. They provide no measurement of waveform timing.</description>
+    </item>
     <item>
       <title>An overlap preference costs one respiratory match in groups</title>
       <link>https://c4rr13rx.github.io/neural-atlas/#result-2nvjx4</link>
