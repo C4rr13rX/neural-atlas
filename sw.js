@@ -1,5 +1,5 @@
-const CACHE='neural-atlas-pwa-v5'
-const PRECACHE=['./','./index.html','./manifest.webmanifest','./feed.xml','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-192-maskable.png','./icons/icon-512-maskable.png']
+const CACHE='neural-atlas-pwa-v6'
+const PRECACHE=['./','./index.html','./manifest.webmanifest','./feed.xml','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-192-maskable.png','./icons/icon-512-maskable.png','./icons/logo-512.png']
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(PRECACHE)).then(()=>self.skipWaiting()))
 })

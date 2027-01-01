@@ -1,0 +1,12 @@
+# Neural Atlas
+
+> Neural Atlas is an installable research presentation that follows living evidence from one spike to a whole network, with every claim cited.
+
+Base URL: https://c4rr13rx.github.io/neural-atlas/
+
+## Pages
+
+- [Live page](https://c4rr13rx.github.io/neural-atlas/): Neural Atlas is an installable research presentation that follows living evidence from one spike to a whole network, with every claim cited.
+- [Markdown summary](https://c4rr13rx.github.io/neural-atlas/index.md): Crawlable answer
+- [Catalog](https://c4rr13rx.github.io/c4rr13rx-atlas/): All STEM presentations
+- [Buy Me A House](https://c4rr13rx.github.io/buy-me-a-house/): USDC on Base
