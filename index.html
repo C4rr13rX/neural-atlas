@@ -2,6 +2,12 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="author" content="Adam C. Edsall"><meta name="theme-color" content="#060e13">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Neural Atlas">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+
 <title>Neural influence &amp; measurement — Adam C. Edsall</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23061014'/%3E%3Cpath d='M4 18H10L14 6L20 30L25 14L28 18H32' fill='none' stroke='%2379efda' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="alternate" type="application/rss+xml" title="Neural Atlas · Research updates" href="https://c4rr13rx.github.io/neural-atlas/feed.xml">
@@ -413,6 +419,15 @@ article h3{margin:28px 0 0;font-size:21px;font-weight:550}
  .coverLinks{gap:6px 17px}
  .coverLinks .link{font-size:14px}
 }
+#installBtn{border:1px solid #83f1d655;border-radius:22px;padding:0 14px;color:var(--mint);font-weight:600}
+#installBtn[hidden]{display:none}
+.caps{list-style:none;padding:0;margin:1.4em 0 0;display:grid;gap:10px}
+.caps li{padding:10px 0;border-top:1px solid var(--line)}
+.caps b{display:block;color:var(--light);font-weight:600}
+.caps span{display:block;margin-top:4px;color:var(--muted);font-size:clamp(14px,1.05vw,17px);line-height:1.45}
+
+#installBtn{border:1px solid #83f1d655;border-radius:22px;padding:0 14px;color:var(--mint);font-weight:600}
+#installBtn[hidden]{display:none}
 </style>
 </head><body>
 <div class="shell">
@@ -420,6 +435,7 @@ article h3{margin:28px 0 0;font-size:21px;font-weight:550}
 <nav aria-label="Presentation controls">
 
 <button id="subscribeBtn" title="Subscribe via RSS" aria-label="Subscribe via RSS" aria-haspopup="dialog"><svg class="beacon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"><circle cx="5" cy="19" r="2.1" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/></svg>Subscribe</button>
+<button id="installBtn" title="Install Neural Atlas" aria-label="Install Neural Atlas">Install</button>
 <button data-panel="chapters" aria-label="Chapters" title="Chapters (C)"><span data-icon="grid"></span><span>Chapters</span></button>
 <button data-panel="sources" aria-label="Citations" title="Citations (R)"><span data-icon="book"></span><span>Citations</span></button>
 <i></i><button id="full" aria-label="Full screen" title="Full screen (F)"><span data-icon="expand"></span></button></nav></header>
@@ -479,12 +495,25 @@ function cover() {
     return `<div class="cover"><div class="heroCopy">
  <div class="eyebrow">Interactive research presentation</div>
  <h1 tabindex="-1">Neural influence<br><em>&amp; measurement</em></h1>
- <p class="lead">Can we predict how a brain circuit responds without knowing what every neuron does?</p>
+ <p class="lead">At its best, this atlas lets you follow living evidence all the way through: one spike, a whole network, what each sensor can see, and what measurement can recover.</p>
  <div class="byline"><strong>Adam C. Edsall</strong><i></i><time datetime="2026-12-30">December 30, 2026</time></div>
  <div class="coverLinks"><button class="primary" data-go="1">Begin presentation ${icon('right')}</button><button class="link" data-go="${route('directions')}">Research directions ${icon('up')}</button></div>
  </div><div class="art" role="group" aria-label="Conceptual illustration of a brain with chapter shortcuts"><div class="orbit"></div><div class="orbit inner"></div><div class="brain" role="img" aria-label="Illustration of a human brain made of luminous turquoise fibers"></div>
  ${[[26.5, 26.2, route('responses')], [57.8, 35, route('networks')], [39.6, 61, route('physiology')]].map(([x, y, i]) => `<button style="left:${x}%;top:${y}%" data-go="${i}" aria-label="Jump to ${titles[i]}" class="spark"><span>${titles[i]} ↗</span></button>`).join('')}
  </div></div>`;
+}
+const atlasPowers = [
+    ['Respond', 'See how living cells answer', 'Human recordings show that sampled neurons can rise, fall, do both, or stay quiet after the same pulse. The atlas lets you inspect that variety instead of a single average, cell by cell.'],
+    ['Time', 'Watch timing change the result', 'A stimulus meets a circuit that already has a history. Explore how the medium and the moment changed what researchers observed, and why the same pulse can land differently.'],
+    ['Map', 'Enter a network of 100 regions', 'Compare group maps, validation maps and one person. See which relationships survive averaging, and which individual differences remain after the crowd is gone.'],
+    ['Sense', 'Ask what a sensor actually sees', 'MRI, EEG, MEG, optical, ultrasound, microwave and quantum methods each capture a different physical signal. The atlas shows how far each measurement reaches, and where it stops.'],
+    ['Combine', 'Test when two signals help', 'Complementary measurements can improve a specific prediction. The atlas compares combined scores with each person’s better single method, so a second signal has to earn its place.'],
+    ['Recover', 'Find the test for unique recovery', 'Exact recovery was possible in an ideal mathematical example. The atlas also shows when many histories can fit the same observations, so recovery stays a test rather than a slogan.'],
+    ['Honest', 'Keep power and limit together', 'At its best, Neural Atlas is a living instrument for evidence: cited, interactive, installable, and clear about what the studies do not establish.']
+];
+function promise() {
+    const row = atlasPowers[selected];
+    return split('At its best', 'From one spike<br><em>to a whole network.</em>', 'At its best, Neural Atlas is a living research instrument. Follow published cells as they answer a pulse, watch timing change the result, enter a network of 100 regions, ask what each sensor actually sees, test when two signals help, and find when a hidden history can be recovered from measurement. Every claim stays cited, interactive, and clear about its limit.', visual('Best of the atlas', pad(selected + 1) + ' / ' + pad(atlasPowers.length), tabs(atlasPowers.map(r => r[0]), selected) + `<div class="file"><div class="micro">${row[0]}</div><h2>${row[1]}</h2><p>${row[2]}</p></div><div class="insight">Can we predict how a brain circuit responds without knowing what every neuron does? Begin here, then follow the evidence.</div>`), '<ul class="caps">' + atlasPowers.map(r => `<li><b>${r[1]}</b><span>${r[2]}</span></li>`).join('') + '</ul>');
 }
 function response() {
     const rows = [['Increased only', '26', 'Activity rose after the pulse.'], ['Decreased only', '19', 'Activity fell after the pulse.'], ['Both responses', '1', 'Firing increased and decreased at different moments.'], ['No detected response', '54', 'The study found no change tied to the timing of the pulse.']];
@@ -703,6 +732,7 @@ const commonRef = data.refs.findIndex(r => r[4].includes('PMC13015518')) + 1;
 const sleepRef = data.refs.findIndex(r => r[4].includes('slpdb/1.0.0')) + 1;
 const shamEntry = evidence.find(u => u.route === 'sham');
 original(0, 0);
+put('promise', 0, 'cover', 'What it can do', 'The fullest true picture of Neural Atlas at its best', [1, 18, 30], promise);
 put('spikes', 1, 'responses', 'How neurons signal', 'From single spikes to a combined count', [37, 38], basics);
 baseSources[1].push(commonRef);
 original(1, 1);
@@ -1013,4 +1043,23 @@ slide = hashSlide();
 paint();
 if (location.hash === '#subscribe')
     showFeed();
-</script></body></html>
+</script>
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))
+}
+let deferredInstall=null
+const installBtn=document.getElementById('installBtn')
+window.addEventListener('beforeinstallprompt',e=>{
+  e.preventDefault()
+  deferredInstall=e
+  if(installBtn)installBtn.hidden=false
+})
+if(installBtn){
+  installBtn.onclick=async()=>{
+    if(deferredInstall){await deferredInstall.prompt();deferredInstall=null;installBtn.hidden=true}
+  }
+}
+if(window.matchMedia('(display-mode: standalone)').matches&&installBtn)installBtn.hidden=true
+</script>
+</body></html>
