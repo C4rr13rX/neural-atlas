@@ -1,13 +1,24 @@
 # Neural Atlas
 
-Interactive research presentation on neural influence and measurement.
+An installable research presentation that follows living evidence from one spike to a whole network.
 
-Open the live guide: https://c4rr13rx.github.io/neural-atlas/
+- See how living cells answer the same pulse in different ways
+- Watch timing change the result
+- Enter a network of 100 regions and compare group maps with one person
+- Ask what each sensor actually sees, and where it stops
+- Test when two signals help, and when a hidden history can be recovered
+- Every claim stays cited, interactive, and clear about its limit
 
 ## Buy Me A House
 
-Coffee fades. Foundations don't.
+Coffee is a receipt. A house is a reason to keep building.
 
-If this work saved you time, send a brick: [Buy Me A House](https://c4rr13rx.github.io/buy-me-a-house/).
+If this work earned a minute of your life, raise a wall: [Buy Me A House](https://c4rr13rx.github.io/buy-me-a-house/).
 
 USDC on Base: `0xb26A13E751051FcC1E4917B86e352705513C112A`
+
+---
+
+Interactive research presentation on neural influence and measurement.
+
+Open the live guide: https://c4rr13rx.github.io/neural-atlas/

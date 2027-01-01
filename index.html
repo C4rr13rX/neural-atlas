@@ -517,6 +517,9 @@ function promise() {
     const row = atlasPowers[selected];
     return split('At its best', 'From one spike<br><em>to a whole network.</em>', 'At its best, Neural Atlas is a living research instrument. Follow published cells as they answer a pulse, watch timing change the result, enter a network of 100 regions, ask what each sensor actually sees, test when two signals help, and find when a hidden history can be recovered from measurement. Every claim stays cited, interactive, and clear about its limit.', visual('Best of the atlas', pad(selected + 1) + ' / ' + pad(atlasPowers.length), tabs(atlasPowers.map(r => r[0]), selected) + `<div class="file"><div class="micro">${row[0]}</div><h2>${row[1]}</h2><p>${row[2]}</p></div><div class="insight">Can we predict how a brain circuit responds without knowing what every neuron does? Begin here, then follow the evidence.</div>`), '<ul class="caps">' + atlasPowers.map(r => `<li><b>${r[1]}</b><span>${r[2]}</span></li>`).join('') + '</ul>');
 }
+function house() {
+    return split('Keep the work standing', 'Buy Me<br><em>A House.</em>', 'If this atlas saved you time, money, or a headache, give the work a roof. Coffee is a receipt. A house is a reason to keep building.', visual('Send USDC on Base', '0xb26A … 112A', `<div class="file"><div class="micro">Raise a wall</div><h2>Buy Me A House</h2><p>No middleman. No subscription. Send USDC on Base to 0xb26A13E751051FcC1E4917B86e352705513C112A.</p></div><div class="insight"><a class="house" href="https://c4rr13rx.github.io/buy-me-a-house/" target="_blank" rel="noopener">Open Buy Me A House</a></div>`), '<p class="aside">The evidence can wait one more slide. If the picture already earned your time, the roof comes first.</p>');
+}
 function response() {
     const rows = [['Increased only', '26', 'Activity rose after the pulse.'], ['Decreased only', '19', 'Activity fell after the pulse.'], ['Both responses', '1', 'Firing increased and decreased at different moments.'], ['No detected response', '54', 'The study found no change tied to the timing of the pulse.']];
     const colors = ['#73ead8', '#94affd', '#ffbe77', '#2c434d'];
@@ -735,6 +738,7 @@ const sleepRef = data.refs.findIndex(r => r[4].includes('slpdb/1.0.0')) + 1;
 const shamEntry = evidence.find(u => u.route === 'sham');
 original(0, 0);
 put('promise', 0, 'cover', 'What it can do', 'The fullest true picture of Neural Atlas at its best', [1, 18, 30], promise);
+put('house', 0, 'cover', 'Buy Me A House', 'Give the work a roof', [1, 18, 30], house);
 put('spikes', 1, 'responses', 'How neurons signal', 'From single spikes to a combined count', [37, 38], basics);
 baseSources[1].push(commonRef);
 original(1, 1);
